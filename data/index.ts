@@ -14,7 +14,7 @@ export const profile = {
   avatar: "/profile/wenjie-wei-avatar.jpg",
   resume: "/resume/wenjie-wei-resume.pdf",
   email: "mariamaddyoc688@gmail.com",
-  github: "https://github.com/wwj",
+  github: "https://github.com/wwj-2005",
   location: "开封市",
   intro:
     "桂林理工大学人工智能专业本科生。简历材料显示专业排名 1/91，获国家奖学金，具备机器人控制、计算机视觉、数据建模与嵌入式开发实践经验。",
@@ -155,7 +155,7 @@ export const socialMedia = [
   {
     id: 1,
     name: "GitHub",
-    href: "https://github.com/wwj",
+    href: "https://github.com/wwj-2005",
     img: "/git.svg",
   },
   {
